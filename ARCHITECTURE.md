@@ -28,4 +28,4 @@ PostgreSQL and pgvector are pending approval. If approved, introduce the databas
 
 `storage/` is reserved for local development files. The deployed storage backend, retention rules, and access controls are open decisions. `mobile/` is reserved for a future React Native and Expo client.
 
-`GET /health` currently checks API process liveness. It requires no database, AI provider, or credentials.
+`GET /health` checks API process liveness and returns `status`, `app`, and `version`. The application name and version come from the same settings used for OpenAPI metadata. The endpoint requires no database, AI provider, or credentials.

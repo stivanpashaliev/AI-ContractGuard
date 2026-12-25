@@ -1,6 +1,6 @@
 # AI ContractGuard requirements
 
-These are initial product requirements for review. The foundation milestone provides a running API with a liveness endpoint.
+These are initial product requirements for review. The foundation milestone provides a running API with a liveness endpoint. `GET /health` returns HTTP 200 with `status` set to `ok` and the configured application name and version in `app` and `version`.
 
 | ID | Functional requirement |
 | --- | --- |
