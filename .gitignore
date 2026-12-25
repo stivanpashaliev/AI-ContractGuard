@@ -1,0 +1,25 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Contracts and generated files
+/storage/*
+!/storage/.gitkeep
+
+# Future Expo client
+node_modules/
+.expo/
